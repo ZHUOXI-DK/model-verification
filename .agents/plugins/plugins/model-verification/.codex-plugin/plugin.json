@@ -1,0 +1,32 @@
+{
+  "name": "model-verification",
+  "version": "1.0.0",
+  "description": "Check equations, simulation code and numerical results against independent calculations. Locate the first discrepancy, test boundary cases, compare versions and assess Monte Carlo precision. Findings are limited to the inputs and tests performed. Real-world validity requires separate evidence.",
+  "author": {
+    "name": "Zhuoxi Yu"
+  },
+  "keywords": [
+    "mathematics",
+    "verification",
+    "simulation",
+    "operations-research"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Model Verification",
+    "shortDescription": "Check maths and simulations",
+    "longDescription": "Check equations, simulation code and numerical results against independent calculations. Locate the first discrepancy, test boundary cases, compare versions and assess Monte Carlo precision. Findings are limited to the inputs and tests performed. Real-world validity requires separate evidence.",
+    "developerName": "Zhuoxi Yu",
+    "category": "Developer Tools",
+    "capabilities": [],
+    "defaultPrompt": [
+      "Check this mathematical claim and look for a counterexample.",
+      "逐期对照方程和程序，找出第一个偏差，说明哪些检查实际运行过。",
+      "Compare the fix with the original on identical inputs, then assess readiness for a sensitivity analysis."
+    ],
+    "brandColor": "#0C5361",
+    "composerIcon": "./assets/mark.png",
+    "logo": "./assets/mark.png"
+  },
+  "license": "MIT"
+}
