@@ -1,0 +1,20 @@
+{
+  "name": "model-verification-tools",
+  "interface": {
+    "displayName": "Model Verification"
+  },
+  "plugins": [
+    {
+      "name": "model-verification",
+      "source": {
+        "source": "local",
+        "path": "./plugins/model-verification"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
