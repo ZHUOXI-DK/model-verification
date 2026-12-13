@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "If this toolkit contributes to your research, please cite the version used."
+title: "Model Verification"
+type: software
+version: "1.0.0"
+authors:
+  - family-names: "Yu"
+    given-names: "Zhuoxi"
+abstract: "An AI-assisted verification toolkit for mathematical modelling and simulation research."
+keywords:
+  - mathematical modelling
+  - simulation verification
+  - operations research
+  - numerical testing
+license: MIT

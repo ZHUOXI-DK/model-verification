@@ -1,0 +1,13 @@
+interface:
+  display_name: Model Verification · 数学建模与仿真核验
+  short_description: 对照方程独立复算，检查边界、修复和仿真精度，判断能否进入敏感性分析
+  default_prompt: 用 $model-verification 核对我的模型说明、代码和结果，独立复算关键量，分清实现错误和建模假设，并判断能否进入下一步。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
